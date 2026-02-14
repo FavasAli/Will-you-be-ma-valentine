@@ -1,0 +1,127 @@
+/* Custom utilities for Tailwind v4 */
+@utility animate-fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@utility animate-slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+@utility animate-bounce-slow {
+  animation: bounceSlow 2s ease-in-out infinite;
+}
+
+@utility animate-pulse-slow {
+  animation: pulseSlow 2s ease-in-out infinite;
+}
+
+@utility delay-100 {
+  animation-delay: 0.1s;
+}
+
+@utility delay-200 {
+  animation-delay: 0.2s;
+}
+
+@utility animation-delay-2 {
+  animation-delay: 2s;
+}
+
+@utility animation-delay-4 {
+  animation-delay: 4s;
+}
+
+@utility animation-delay-6 {
+  animation-delay: 6s;
+}
+
+@utility animation-delay-8 {
+  animation-delay: 8s;
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(10deg);
+  }
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-100px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Floating hearts animation */
+.heart-float {
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.4;
+}
+
+/* Falling hearts animation */
+.heart-fall {
+  animation: fall 5s linear infinite;
+  opacity: 0.6;
+}
+
+/* Button effects */
+.yes-button {
+  animation: pulseSlow 2s ease-in-out infinite;
+}
+
+.no-button {
+  cursor: pointer;
+  user-select: none;
+}

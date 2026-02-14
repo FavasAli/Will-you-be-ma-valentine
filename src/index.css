@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Source+Sans+3:wght@300;400;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme inline {
+  --color-old-rose: #CC8899;
+  --color-cherry-rose: #AB274F;
+  --color-pastel-pink: #FFC0CB;
+  --color-hot-rose: #CA1F7B;
+  --color-blush-rose: #DE5D83;
+  
+  --font-heading: 'Pacifico', cursive;
+  --font-body: 'Source Sans 3', sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-body);
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-heading);
+  }
+}
